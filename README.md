@@ -41,12 +41,12 @@ Dieser Workshop ist mehr als eine Vorführung. Gemeinsam mit Herrn Lommatzsch
 untersuchen wir, wie gut sich LiaScript und die KI-Werkzeuge für die Schule
 eignen. Ihr seid dabei unsere Testerinnen und Tester.
 
-Dieser Workshop ist **keine Werbeveranstaltung**, sondern ein Experiment.
+Dieser Workshop ist **keine klassisches Tutorial**, sondern ein Experiment.
 
 Gemeinsam mit **Herrn Lommatzsch** untersuchen wir:
 
 1. Kann man mit dem **LiveEditor** in kurzer Zeit einen guten Kurs schreiben?
-2. Welche **Templates** helfen wirklich im Unterricht?
+2. Welche **Templates** sind attraktive Unterstützungen für Lehrkräfte?
 3. Hilft eine **KI wie der LiaAgent** – oder macht sie mehr Arbeit, als sie
    abnimmt?
 
