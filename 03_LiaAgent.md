@@ -221,7 +221,9 @@ Lernhelfer durch und achtet darauf, ob der Kurs gut aufgebaut ist und ob man
 gut damit arbeiten kann.
 
 Meldet euch über den **Link im [Pad](https://yopad.eu/p/LiaScriptTutorial_Dez2026)** an (Zugang auf eurem Gruppenzettel) und
-geht den Kurs zu zweit durch – als wärt ihr in der 8. Klasse.
+geht den Kurs zu zweit durch – als wärt ihr in der 8. Klasse. Ihr bekommt eine
+ausgebaute Fassung, nach demselben Plan vorbereitet, mit Simulation und
+Periodensystem.
 
 **Achtet auf zwei Dinge:**
 

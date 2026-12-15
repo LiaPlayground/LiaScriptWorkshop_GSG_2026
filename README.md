@@ -170,7 +170,8 @@ Schreiben eines Kurses, dann mit euch beim Lernen.
 | **2** | ihr, die **Lernenden** | **adaptiver Lernhelfer:** begleitet euch durch den Kurs und hilft, wenn ihr hängt |
 
 - **Phase 1:** Der **LiaAgent** schreibt live einen Kurs nach einem Plan.
-- **Phase 2:** Ihr lernt mit diesem Kurs und einem **KI-Lernhelfer** (**Aufgabe 5**):
+- **Phase 2:** Ihr lernt mit einer ausgebauten Fassung, nach demselben Plan
+  vorbereitet, und einem **KI-Lernhelfer** (**Aufgabe 5**):
   Ist der Kurs logisch aufgebaut? Lässt er sich gut bedienen?
 
 > Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
