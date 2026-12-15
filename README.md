@@ -72,10 +72,10 @@ Gemeinsam mit **Herrn Lommatzsch** untersuchen wir:
 | Zeit          | Was passiert?                                                       |
 | ------------- | ------------------------------------------------------------------- |
 | 0 – 10 min    | Was ist LiaScript? Unser Experiment                                 |
-| 10 – 45 min   | [**Teil 1:** Schreiben im LiveEditor](01_LiveEditor.md)             |
+| 10 – 45 min   | [**Teil 1:** Schreiben im LiveEditor](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/01_LiveEditor.md)             |
 | 45 – 50 min   | ☕ Pause                                                             |
-| 50 – 80 min   | [**Teil 2:** Templates – Musik, Physik, Chemie …](02_Templates.md) |
-| 80 – 100 min  | [**Teil 3:** Der LiaAgent – KI schreibt mit](03_LiaAgent.md)        |
+| 50 – 80 min   | [**Teil 2:** Templates – Musik, Physik, Chemie …](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/02_Templates.md) |
+| 80 – 100 min  | [**Teil 3:** Der LiaAgent – KI schreibt mit](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/03_LiaAgent.md)        |
 | 100 – 115 min | Ihr präsentiert eure Kurse                                          |
 | 115 – 120 min | Speichern, mitnehmen, Feedback                                      |
 
@@ -120,7 +120,7 @@ Quizze und eine Animation.
 
 ![Der LiveEditor: oben wird geschrieben, unten erscheint der fertige Kurs](img/liveeditor.png)
 
-👉 **[Zu den Materialien von Teil 1](01_LiveEditor.md)**
+👉 **[Zu den Materialien von Teil 1](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/01_LiveEditor.md)**
 
 # Teil 2: Templates
 
@@ -144,7 +144,7 @@ import: https://raw.githubusercontent.com/LiaTemplates/ABCjs/main/README.md
 
 - **Aufgabe 4:** ein Template in den eigenen Kurs einbauen
 
-👉 **[Zu den Materialien von Teil 2](02_Templates.md)**
+👉 **[Zu den Materialien von Teil 2](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/02_Templates.md)**
 
 # Teil 3: Der LiaAgent
 
@@ -162,7 +162,7 @@ erweitern – und ihr prüft, ob das Ergebnis etwas taugt.
 > Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
 > gebt keine persönlichen Daten ein.
 
-👉 **[Zu den Materialien von Teil 3](03_LiaAgent.md)**
+👉 **[Zu den Materialien von Teil 3](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/03_LiaAgent.md)**
 
 # Speichern & mitnehmen
 
