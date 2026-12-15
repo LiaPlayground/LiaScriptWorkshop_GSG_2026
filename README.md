@@ -176,7 +176,7 @@ Schreiben eines Kurses, dann mit euch beim Lernen.
 > Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
 > gebt keine persönlichen Daten ein.
 
-👉 Den Link zum **KI-Klassenraum** findet ihr im Pad, eure Zugangsdaten bekommt
+👉 Den Link zum **KI-Klassenraum** findet ihr im [Pad](https://yopad.eu/p/LiaScriptTutorial_Dez2026), eure Zugangsdaten bekommt
 ihr auf einem Zettel.
 
 # Speichern & mitnehmen

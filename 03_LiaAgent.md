@@ -198,7 +198,7 @@ So passt sich der Lernhelfer an euch an:
 
 {{1}}
 > ⚠️ **Ehrlich gesagt:** Der Lernhelfer läuft auf Herrn Zugs Laptop – ihr
-> meldet euch über den Link im Pad an. Ein normal veröffentlichter Kurs hat
+> meldet euch über den Link im [Pad](https://yopad.eu/p/LiaScriptTutorial_Dez2026) an. Ein normal veröffentlichter Kurs hat
 > keinen Chat.
 
 ## Wer sieht eure Daten?
@@ -220,7 +220,7 @@ Jetzt seid ihr die Lernenden. Meldet euch an, geht den Kurs mit dem
 Lernhelfer durch und achtet darauf, ob der Kurs gut aufgebaut ist und ob man
 gut damit arbeiten kann.
 
-Meldet euch über den **Link im Pad** an (Zugang auf eurem Gruppenzettel) und
+Meldet euch über den **Link im [Pad](https://yopad.eu/p/LiaScriptTutorial_Dez2026)** an (Zugang auf eurem Gruppenzettel) und
 geht den Kurs zu zweit durch – als wärt ihr in der 8. Klasse.
 
 **Achtet auf zwei Dinge:**

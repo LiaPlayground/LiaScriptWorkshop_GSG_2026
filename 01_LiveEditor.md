@@ -47,7 +47,7 @@ müsst nichts installieren und braucht kein Konto.
 Zum Schreiben benutzen wir den **LiveEditor**. Er läuft im Browser – keine
 Installation, kein Konto.
 
-1. Öffnet **[unsere Vorlage im LiveEditor](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)** – den Link gibt es auch im Pad
+1. Öffnet **[unsere Vorlage im LiveEditor](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)** – den Link gibt es auch im [Pad](https://yopad.eu/p/LiaScriptTutorial_Dez2026)
    und als QR-Code unten.
 2. **Sofort:** oben rechts im Menü **⋮** auf **„Kopie anlegen“** klicken.
    Erst dann wird euer Kurs gespeichert!
