@@ -176,7 +176,8 @@ Schreiben eines Kurses, dann mit euch beim Lernen.
 > Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
 > gebt keine persönlichen Daten ein.
 
-👉 **[Zu den Materialien von Teil 3](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/03_LiaAgent.md)**
+👉 Den Link zum **KI-Klassenraum** findet ihr im Pad, eure Zugangsdaten bekommt
+ihr auf einem Zettel.
 
 # Speichern & mitnehmen
 
