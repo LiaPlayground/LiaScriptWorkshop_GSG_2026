@@ -1,5 +1,5 @@
 <!--
-author:   Klasse 11, Geschwister-Scholl-Gymnasium
+author:   Klasse 11, Geschwister-Scholl-Gymnasium Freiberg
 version:  0.1.0
 language: de
 narrator: Deutsch Female

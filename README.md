@@ -1,10 +1,10 @@
 <!--
-author:   Sebastian Zug (TU Bergakademie Freiberg), Martin Lommatzsch (Geschwister-Scholl-Gymnasium)
+author:   Sebastian Zug (TU Bergakademie Freiberg), Martin Lommatzsch (Geschwister-Scholl-Gymnasium Freiberg)
 version:  1.1.0
 language: de
 narrator: Deutsch Female
 
-comment:  LiaScript-Workshop für die 11. Klasse am Geschwister-Scholl-Gymnasium:
+comment:  LiaScript-Workshop für die 11. Klasse am Geschwister-Scholl-Gymnasium Freiberg:
           interaktive Lernkurse aus einfachem Text schreiben – LiveEditor,
           Templates und der LiaAgent. Ein gemeinsames Experiment mit
           Martin Lommatzsch: Wie gut eignen sich die Werkzeuge für die Schule?
@@ -26,7 +26,7 @@ herauszufinden, ob sich diese Werkzeuge für die Schule eignen.
 <div style="display: flex; flex-wrap: wrap; gap: 2.5rem; margin-top: 1.2rem;">
 <div>
 <div style="font-weight: 600;">Martin Lommatzsch</div>
-<div style="opacity: .7;">Geschwister-Scholl-Gymnasium</div>
+<div style="opacity: .7;">Geschwister-Scholl-Gymnasium Freiberg</div>
 </div>
 <div>
 <div style="font-weight: 600;">Prof. Dr. Sebastian Zug</div>

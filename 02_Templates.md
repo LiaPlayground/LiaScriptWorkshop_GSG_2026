@@ -4,7 +4,7 @@ version:  1.0.0
 language: de
 narrator: Deutsch Female
 
-comment:  Teil 2 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium:
+comment:  Teil 2 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium Freiberg:
           Templates erweitern LiaScript um Python, Noten, Diagramme,
           Chemie und Stromkreise – mit Beispielen zum Thema Weihnachten.
 

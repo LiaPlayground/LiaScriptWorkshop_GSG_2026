@@ -4,7 +4,7 @@ version:  1.0.0
 language: de
 narrator: Deutsch Female
 
-comment:  Teil 3 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium:
+comment:  Teil 3 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium Freiberg:
           Der LiaAgent erweitert einen bestehenden Kurs – und die Klasse
           prüft kritisch, was die KI daraus macht.
 -->

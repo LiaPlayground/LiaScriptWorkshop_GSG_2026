@@ -4,7 +4,7 @@ version:  1.0.0
 language: de
 narrator: Deutsch Female
 
-comment:  Teil 1 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium:
+comment:  Teil 1 des LiaScript-Workshops am Geschwister-Scholl-Gymnasium Freiberg:
           den LiveEditor kennenlernen und die ersten eigenen Folien,
           Quizze und Animationen schreiben.
 -->
