@@ -20,7 +20,7 @@ einen Browser und euren Spickzettel.
 
 Ihr braucht:
 
-- einen Laptop mit Browser (am besten Chrome, Edge oder Firefox)
+- einen Laptop oder ein Tablet mit Browser (am besten Chrome, Edge oder Firefox)
 - euren **Spickzettel** (Papier)
 - eine Partnerin oder einen Partner – ihr arbeitet zu zweit
 

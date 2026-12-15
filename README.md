@@ -11,7 +11,10 @@ comment:  LiaScript-Workshop für die 11. Klasse am Geschwister-Scholl-Gymnasium
           Dauer: 120 Minuten.
 -->
 
-# LiaScript-Workshop
+# Bau dir deinen Kurs doch selbst!
+
+**Erstellung interaktiver Lernmaterialien mit LiaScript**
+
 
 --{{0}}--
 Willkommen zum LiaScript-Workshop! In den nächsten zwei Stunden baut ihr euren
@@ -22,7 +25,7 @@ herauszufinden, ob sich diese Werkzeuge für die Schule eignen.
 
 Ihr braucht:
 
-- einen Laptop mit Browser (am besten Chrome, Edge oder Firefox)
+- einen Laptop oder ein Tablet mit Browser (am besten Chrome, Edge oder Firefox)
 - euren **Spickzettel** (Papier)
 - eine Partnerin oder einen Partner – ihr arbeitet zu zweit
 
@@ -30,21 +33,6 @@ Ihr braucht:
 
 [qr-code](https://yopad.eu/p/LiaScriptTutorial_Dez2026)
 
---{{1}}--
-Und das Beste: Der Kurs, den ihr gerade seht, ist selbst nur eine Textdatei.
-
-{{1}}
-****
-Dieser Kurs, den ihr gerade seht? **Ist selbst nur eine Textdatei.** 😉
-
-Probiert es aus – das hier ist ein echtes Quiz:
-
-Was glaubt ihr: Wie lange dauert es, so eine Quizfrage zu schreiben?
-
-- [( )] etwa eine Stunde
-- [( )] etwa zehn Minuten
-- [(X)] weniger als eine Minute
-****
 
 ## Ein gemeinsames Experiment
 
