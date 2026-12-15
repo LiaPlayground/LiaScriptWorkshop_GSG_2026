@@ -85,7 +85,7 @@ Gemeinsam mit **Herrn Lommatzsch** untersuchen wir:
 | 10 – 45 min   | [**Teil 1:** Schreiben im LiveEditor](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/01_LiveEditor.md)             |
 | 45 – 50 min   | ☕ Pause                                                             |
 | 50 – 80 min   | [**Teil 2:** Templates – Musik, Physik, Chemie …](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/02_Templates.md) |
-| 80 – 100 min  | [**Teil 3:** Der LiaAgent – KI schreibt mit](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/03_LiaAgent.md)        |
+| 80 – 100 min  | [**Teil 3:** KI im Kurs – zwei Rollen](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/03_LiaAgent.md)        |
 | 100 – 115 min | Ihr präsentiert eure Kurse                                          |
 | 115 – 120 min | Speichern, mitnehmen, Feedback                                      |
 
@@ -156,18 +156,22 @@ import: https://raw.githubusercontent.com/LiaTemplates/ABCjs/main/README.md
 
 👉 **[Zu den Materialien von Teil 2](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/02_Templates.md)**
 
-# Teil 3: Der LiaAgent
+# Teil 3: KI im Kurs – zwei Rollen
 
 --{{0}}--
-Im dritten Teil geben wir einen fertigen Kurs an eine KI. Der LiaAgent soll ihn
-erweitern – und ihr prüft, ob das Ergebnis etwas taugt.
+Im dritten Teil erlebt ihr die KI in zwei Rollen: zuerst mit der Lehrkraft beim
+Schreiben eines Kurses, dann mit euch beim Lernen.
 
-**Kann eine KI unseren Kurs besser machen?**
+**Die KI kann in einem Kurs zwei ganz verschiedene Rollen spielen:**
 
-1. Wir geben dem **LiaAgent** einen fertigen Kurs.
-2. Der Agent **plant** mit uns und **schreibt** neue Folien.
-3. Ihr **probiert** den Kurs mit einem KI-Lernbegleiter aus (**Aufgabe 5**):
-   Ist er logisch aufgebaut? Lässt er sich gut bedienen?
+| Phase | Wer arbeitet mit der KI? | Rolle der KI |
+| ----- | ------------------------ | ------------ |
+| **1** | die **Lehrkraft** | **Autorenunterstützung:** plant, schreibt und prüft den Kurs – die Lehrkraft entscheidet |
+| **2** | ihr, die **Lernenden** | **adaptiver Lernhelfer:** begleitet euch durch den Kurs und hilft, wenn ihr hängt |
+
+- **Phase 1:** Der **LiaAgent** schreibt live einen Kurs nach einem Plan.
+- **Phase 2:** Ihr lernt mit diesem Kurs und einem **KI-Lernhelfer** (**Aufgabe 5**):
+  Ist der Kurs logisch aufgebaut? Lässt er sich gut bedienen?
 
 > Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
 > gebt keine persönlichen Daten ein.
@@ -213,8 +217,7 @@ Zeigt euren Kurs der Klasse – **3 Minuten pro Gruppe**:
 Zum Schluss noch einmal eure Meinung. Sie fließt direkt in unsere Untersuchung
 mit Herrn Lommatzsch ein.
 
-Eure Rückmeldung fließt direkt in unsere **Untersuchung mit Herrn
-Lommatzsch** ein. **Zum Schluss eine Runde:**
+Eure Rückmeldung fließt direkt in unsere **Untersuchung mit Herrn Lommatzsch** ein:
 
 - Was nehmt ihr mit – und was hat euch gefehlt?
 - Würdet ihr LiaScript noch einmal benutzen, zum Beispiel für ein Referat?
