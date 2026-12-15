@@ -18,27 +18,19 @@ Willkommen zum LiaScript-Workshop! In den nächsten zwei Stunden baut ihr euren
 eigenen interaktiven Lernkurs – nur aus einfachem Text. Und ihr helft uns
 herauszufinden, ob sich diese Werkzeuge für die Schule eignen.
 
-<div style="background: linear-gradient(135deg, #0b2e33 0%, #0f5257 60%, #13787b 100%); border-radius: 18px; padding: 1.4rem; color: #fff; font-family: inherit;">
+<div style="border-top: 1px solid rgba(128,128,128,.4); border-bottom: 1px solid rgba(128,128,128,.4); padding: 1.2rem 0; margin: 1rem 0;">
 
-<div style="background: #fff; color: #10262a; border: 3px solid #3fe0e6; border-radius: 14px; padding: 0.9rem 1.2rem; text-align: center; box-shadow: 0 0 18px rgba(63,224,230,.35);">
-<div style="font-size: 1.35em; font-weight: 800;">Erstellung interaktiver Lernmaterialien mit LiaScript</div>
-<div style="margin-top: .3rem; opacity: .75;">Workshop für die Klasse 11 – und ein gemeinsames Experiment</div>
-</div>
+<div style="font-size: 1.3em; font-weight: 600;">Erstellung interaktiver Lernmaterialien mit LiaScript</div>
+<div style="margin-top: .3rem; opacity: .7;">16.12.2026 · 14:00 – 16:00 Uhr · Raum A203</div>
 
-<div style="display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; margin: 1.1rem 0;">
-<span style="background: #fff; color: #10262a; border: 2px solid #3fe0e6; border-radius: 999px; padding: .35rem 1rem; font-weight: 700;">📅 16.12.2026</span>
-<span style="background: #fff; color: #10262a; border: 2px solid #3fe0e6; border-radius: 999px; padding: .35rem 1rem; font-weight: 700;">🕑 14:00 – 16:00 Uhr</span>
-<span style="background: #fff; color: #10262a; border: 2px solid #3fe0e6; border-radius: 999px; padding: .35rem 1rem; font-weight: 700;">📍 Raum A203</span>
+<div style="display: flex; flex-wrap: wrap; gap: 2.5rem; margin-top: 1.2rem;">
+<div>
+<div style="font-weight: 600;">Martin Lommatzsch</div>
+<div style="opacity: .7;">Geschwister-Scholl-Gymnasium</div>
 </div>
-
-<div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-<div style="flex: 1 1 17rem; max-width: 23rem; background: #fff; color: #10262a; border: 2px solid #3fe0e6; border-radius: 14px; padding: .8rem 1rem; text-align: center;">
-<div style="font-size: 1.15em; font-weight: 800;">Martin Lommatzsch</div>
-<div style="opacity: .75;">Geschwister-Scholl-Gymnasium</div>
-</div>
-<div style="flex: 1 1 17rem; max-width: 23rem; background: #fff; color: #10262a; border: 2px solid #3fe0e6; border-radius: 14px; padding: .8rem 1rem; text-align: center;">
-<div style="font-size: 1.15em; font-weight: 800;">Prof. Dr. Sebastian Zug</div>
-<div style="opacity: .75;">TU Bergakademie Freiberg</div>
+<div>
+<div style="font-weight: 600;">Prof. Dr. Sebastian Zug</div>
+<div style="opacity: .7;">TU Bergakademie Freiberg</div>
 </div>
 </div>
 
