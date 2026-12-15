@@ -50,7 +50,7 @@ Installation, kein Konto.
 1. Öffnet **[unsere Vorlage im LiveEditor](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)** – den Link gibt es auch im Pad
    und als QR-Code unten.
 2. **Sofort:** oben rechts im Menü **⋮** auf **„Kopie anlegen“** klicken
-   (englisch: „Make a copy“). Erst dann wird euer Kurs gespeichert!
+   Erst dann wird euer Kurs gespeichert!
 3. Oben rechts bei **„DE“ / „EN“** könnt ihr die Sprache umstellen.
 
 [qr-code](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)
