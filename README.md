@@ -1,5 +1,5 @@
 <!--
-author:   Sebastian Zug
+author:   Sebastian Zug (TU Bergakademie Freiberg), Martin Lommatzsch (Geschwister-Scholl-Gymnasium)
 version:  1.1.0
 language: de
 narrator: Deutsch Female
@@ -14,6 +14,8 @@ comment:  LiaScript-Workshop für die 11. Klasse am Geschwister-Scholl-Gymnasium
 # Bau dir deinen Kurs doch selbst!
 
 **Erstellung interaktiver Lernmaterialien mit LiaScript**
+
+Martin Lommatzsch (Geschwister-Scholl-Gymnasium) · Prof. Dr. Sebastian Zug (TU Bergakademie Freiberg)
 
 
 --{{0}}--
