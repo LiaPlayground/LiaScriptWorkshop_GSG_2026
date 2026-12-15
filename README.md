@@ -1,0 +1,221 @@
+<!--
+author:   Sebastian Zug
+version:  1.1.0
+language: de
+narrator: Deutsch Female
+
+comment:  LiaScript-Workshop für die 11. Klasse am Geschwister-Scholl-Gymnasium:
+          interaktive Lernkurse aus einfachem Text schreiben – LiveEditor,
+          Templates und der LiaAgent. Ein gemeinsames Experiment mit
+          Martin Lommatzsch: Wie gut eignen sich die Werkzeuge für die Schule?
+          Dauer: 120 Minuten.
+-->
+
+# LiaScript-Workshop
+
+--{{0}}--
+Willkommen zum LiaScript-Workshop! In den nächsten zwei Stunden baut ihr euren
+eigenen interaktiven Lernkurs – nur aus einfachem Text. Und ihr helft uns
+herauszufinden, ob sich diese Werkzeuge für die Schule eignen.
+
+> **Heute baut ihr euren eigenen interaktiven Lernkurs – nur aus Text.**
+
+Ihr braucht:
+
+- einen Laptop mit Browser (am besten Chrome, Edge oder Firefox)
+- euren **Spickzettel** (Papier)
+- eine Partnerin oder einen Partner – ihr arbeitet zu zweit
+
+**Alle Links für heute:** [yopad.eu/p/LiaScriptTutorial_Dez2026](https://yopad.eu/p/LiaScriptTutorial_Dez2026)
+
+[qr-code](https://yopad.eu/p/LiaScriptTutorial_Dez2026)
+
+--{{1}}--
+Und das Beste: Der Kurs, den ihr gerade seht, ist selbst nur eine Textdatei.
+
+{{1}}
+****
+Dieser Kurs, den ihr gerade seht? **Ist selbst nur eine Textdatei.** 😉
+
+Probiert es aus – das hier ist ein echtes Quiz:
+
+Was glaubt ihr: Wie lange dauert es, so eine Quizfrage zu schreiben?
+
+- [( )] etwa eine Stunde
+- [( )] etwa zehn Minuten
+- [(X)] weniger als eine Minute
+****
+
+## Ein gemeinsames Experiment
+
+--{{0}}--
+Dieser Workshop ist mehr als eine Vorführung. Gemeinsam mit Herrn Lommatzsch
+untersuchen wir, wie gut sich LiaScript und die KI-Werkzeuge für die Schule
+eignen. Ihr seid dabei unsere Testerinnen und Tester.
+
+Dieser Workshop ist **keine Werbeveranstaltung**, sondern ein Experiment.
+
+Gemeinsam mit **Herrn Lommatzsch** untersuchen wir:
+
+1. Kann man mit dem **LiveEditor** in kurzer Zeit einen guten Kurs schreiben?
+2. Welche **Templates** helfen wirklich im Unterricht?
+3. Hilft eine **KI wie der LiaAgent** – oder macht sie mehr Arbeit, als sie
+   abnimmt?
+
+{{1}}
+> 🔬 **Ihr seid die Testerinnen und Tester.** Am Ende jedes Teils sprechen wir
+> kurz darüber. Sagt ehrlich, was nervt und was gut ist – genau das wollen
+> wir wissen.
+
+## Ablauf
+
+| Zeit          | Was passiert?                                                       |
+| ------------- | ------------------------------------------------------------------- |
+| 0 – 10 min    | Was ist LiaScript? Unser Experiment                                 |
+| 10 – 45 min   | [**Teil 1:** Schreiben im LiveEditor](01_LiveEditor.md)             |
+| 45 – 50 min   | ☕ Pause                                                             |
+| 50 – 80 min   | [**Teil 2:** Templates – Musik, Physik, Chemie …](02_Templates.md) |
+| 80 – 100 min  | [**Teil 3:** Der LiaAgent – KI schreibt mit](03_LiaAgent.md)        |
+| 100 – 115 min | Ihr präsentiert eure Kurse                                          |
+| 115 – 120 min | Speichern, mitnehmen, Feedback                                      |
+
+**Unser roter Faden:** 🎄 **Weihnachten – wissenschaftlich betrachtet.** Jede
+Gruppe wählt einen Aspekt und baut ihn Schritt für Schritt aus.
+
+## Was ist LiaScript?
+
+--{{0}}--
+LiaScript übersetzt einfachen Text in einen interaktiven Kurs. Ihr schreibt,
+was ihr zeigen wollt – LiaScript macht daraus Folien, Quizze und mehr.
+
+LiaScript macht aus **einfachem Text** einen **interaktiven Kurs**:
+
+``` ascii
++-------------------------+                 +--------------------------+
+| Hauptstadt?             |                 |  Hauptstadt?             |
+|                         |   LiaScript     |                          |
+| - [( )] Leipzig         | --------------> |  ○ Leipzig               |
+| - [(X)] Dresden         |                 |  ● Dresden     [Prüfen]  |
++-------------------------+                 +--------------------------+
+   "Das tippt ihr"                             "Das sehen andere"
+```
+
+- **Kein Programmieren nötig** – die Regeln passen auf einen Spickzettel.
+- **Läuft in jedem Browser**, auch auf dem Handy.
+- **Drei Ansichten:** als Lehrbuch zum Lesen, als Folien oder als Präsentation
+  mit Vorlesestimme. Probiert es oben rechts beim Buch-Symbol 📖 aus!
+
+# Teil 1: Schreiben im LiveEditor
+
+--{{0}}--
+Im ersten Teil schreibt ihr zu zweit euren eigenen Mini-Kurs: Folien, ein Bild,
+Quizze und eine Animation.
+
+**Ihr schreibt euren ersten Kurs – zu zweit, mit dem Spickzettel.**
+
+- Den **LiveEditor** im Browser öffnen – keine Installation, kein Konto
+- **Aufgabe 1:** Folien, Text und ein Bild
+- **Aufgabe 2:** drei Arten von Quizzen
+- **Aufgabe 3:** Einblenden und Vorlesen
+
+![Der LiveEditor: oben wird geschrieben, unten erscheint der fertige Kurs](img/liveeditor.png)
+
+👉 **[Zu den Materialien von Teil 1](01_LiveEditor.md)**
+
+# Teil 2: Templates
+
+--{{0}}--
+Im zweiten Teil bekommt euer Kurs neue Fähigkeiten: Noten, Stromkreise,
+Chemie, Diagramme oder Python.
+
+**Templates geben LiaScript neue Fähigkeiten** – mit einer einzigen Zeile:
+
+````markdown
+import: https://raw.githubusercontent.com/LiaTemplates/ABCjs/main/README.md
+````
+
+| Euer Aspekt                   | Template                      |
+| ----------------------------- | ----------------------------- |
+| 🎵 Weihnachtslieder           | Noten schreiben und abspielen |
+| 💡 Die Lichterkette           | Stromkreise bauen             |
+| ✨ Wunderkerzen               | Periodensystem, Chemie-Labor  |
+| 🍪 Plätzchen backen           | Diagramme zeichnen            |
+| 📅 Wie viele Tage noch?       | Python ausführen              |
+
+- **Aufgabe 4:** ein Template in den eigenen Kurs einbauen
+
+👉 **[Zu den Materialien von Teil 2](02_Templates.md)**
+
+# Teil 3: Der LiaAgent
+
+--{{0}}--
+Im dritten Teil geben wir einen fertigen Kurs an eine KI. Der LiaAgent soll ihn
+erweitern – und ihr prüft, ob das Ergebnis etwas taugt.
+
+**Kann eine KI unseren Kurs besser machen?**
+
+1. Wir geben dem **LiaAgent** einen fertigen Kurs.
+2. Der Agent **plant** mit uns und **schreibt** neue Folien.
+3. Ihr **probiert** den Kurs mit einem KI-Lernbegleiter aus (**Aufgabe 5**):
+   Ist er logisch aufgebaut? Lässt er sich gut bedienen?
+
+> Die KI läuft nur auf dem Laptop von Herrn Zug. Ihr installiert nichts und
+> gebt keine persönlichen Daten ein.
+
+👉 **[Zu den Materialien von Teil 3](03_LiaAgent.md)**
+
+# Speichern & mitnehmen
+
+--{{0}}--
+Euer Kurs liegt bisher nur in diesem Browser. Damit er nicht verloren geht,
+sichert ihr ihn jetzt.
+
+> ⚠️ Euer Kurs liegt **nur in diesem Browser**. Sichert ihn jetzt!
+
+Im LiveEditor oben rechts: **„Share & export“**
+
+![Der Dialog „Share & export“ im LiveEditor](img/publish.png)
+
+**1. Datei sichern** (immer machen!)
+
+- **„Download & export“** → den Kurs als Datei herunterladen.
+- Später: **„New Course“ → „Upload file“** – und ihr könnt weiterarbeiten.
+
+**2. Einen Link zum Teilen erzeugen**
+
+- **„Publish“ → „Publish on Nostr“**: dauerhafter Link, **kein Konto nötig**.
+- **„Publish“ → „Send the course inside the link“**: Der ganze Kurs steckt im
+  Link – geht aber nur für **kurze Kurse ohne eigene Bilder**.
+
+Schickt euch den Link selbst, z. B. per Mail oder Messenger.
+
+## Präsentation
+
+Zeigt euren Kurs der Klasse – **3 Minuten pro Gruppe**:
+
+1. Öffnet euren Link auf dem Beamer-Rechner.
+2. Erzählt kurz: **Welcher Aspekt? Welches Template?**
+3. Lasst die Klasse **ein Quiz lösen**. 🙋
+
+## Feedback
+
+--{{0}}--
+Zum Schluss noch einmal eure Meinung. Sie fließt direkt in unsere Untersuchung
+mit Herrn Lommatzsch ein.
+
+Eure Rückmeldung fließt direkt in unsere **Untersuchung mit Herrn
+Lommatzsch** ein. **Zum Schluss eine Runde:**
+
+- Was nehmt ihr mit – und was hat euch gefehlt?
+- Würdet ihr LiaScript noch einmal benutzen, zum Beispiel für ein Referat?
+- Welches der drei Werkzeuge – LiveEditor, Templates, LiaAgent – passt am
+  besten in die Schule?
+
+## Links zum Weitermachen
+
+- **LiveEditor:** [liascript.github.io/LiveEditor](https://liascript.github.io/LiveEditor/)
+- **Templates:** [github.com/LiaTemplates](https://github.com/LiaTemplates)
+- **Anleitung zu LiaScript:** [liascript.github.io](https://liascript.github.io)
+- **Spickzettel zum Ausdrucken:** [spickzettel.pdf](spickzettel.pdf)
+
+**Danke fürs Mitmachen!** 🎉

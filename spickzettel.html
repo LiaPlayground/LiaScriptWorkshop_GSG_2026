@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>LiaScript – Spickzettel</title>
+<style>
+  @page { size: A4; margin: 9mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: #1d2433; margin: 0; font-size: 9.6pt; line-height: 1.3; }
+  .page { width: 192mm; height: 278mm; display: flex; flex-direction: column; overflow: hidden; }
+  .page + .page { break-before: page; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2.5px solid #0b6e99; padding-bottom: 2mm; margin-bottom: 3mm; }
+  header h1 { font-size: 19pt; margin: 0; color: #0b6e99; letter-spacing: -0.3px; }
+  header .sub { font-size: 9.5pt; color: #555; }
+  .head-row { display: grid; grid-template-columns: 34mm minmax(0,1.15fr) minmax(0,1fr); gap: 0 3mm; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.6px; color: #777; margin-bottom: 1mm; }
+  .grid { display: flex; flex-direction: column; gap: 1.4mm; flex: 1; }
+  .card { display: grid; grid-template-columns: 34mm minmax(0,1.15fr) minmax(0,1fr); gap: 0 3mm; border: 1px solid #cfd8e3; border-radius: 2mm; padding: 1.2mm 2.2mm; break-inside: avoid; align-items: start; }
+  .num { font-size: 13pt; font-weight: 700; color: #0b6e99; line-height: 1.1; display: flex; gap: 2mm; align-items: baseline; }
+  .num h3 { color: #1d2433; font-size: 10pt; line-height: 1.2; margin: 0; }
+  .card h3 { margin: 0 0 1mm; font-size: 10.3pt; }
+  pre, code { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 8.2pt; }
+  pre { background: #f2f5f9; border-left: 2.5px solid #0b6e99; margin: 0; padding: 0.9mm 2mm; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 1mm; line-height: 1.2; }
+  .out { font-size: 9pt; }
+  .out .hint { color: #555; font-size: 8.3pt; margin-top: 0.8mm; }
+  .slide-h { font-weight: 700; font-size: 11pt; }
+  .opt { display: flex; align-items: center; gap: 1.5mm; margin: 0.4mm 0; }
+  .radio, .check { width: 3.2mm; height: 3.2mm; border: 1.3px solid #444; display: inline-block; }
+  .radio { border-radius: 50%; }
+  .radio.on::after { content: ""; display: block; width: 1.4mm; height: 1.4mm; margin: 0.6mm; border-radius: 50%; background: #2e7d32; }
+  .check.on { background: #2e7d32; border-color: #2e7d32; position: relative; }
+  .check.on::after { content: "✓"; color: #fff; font-size: 7pt; position: absolute; left: 0.5mm; top: -0.6mm; }
+  .btn { display: inline-block; border: 1px solid #0b6e99; color: #0b6e99; border-radius: 1mm; padding: 0 1.5mm; font-size: 8pt; }
+  .gap { display: inline-block; border: 1px solid #888; width: 22mm; height: 4.5mm; vertical-align: middle; border-radius: 0.8mm; }
+  .badge { display: inline-block; background: #0b6e99; color: #fff; border-radius: 50%; width: 4.2mm; height: 4.2mm; text-align: center; font-size: 7.5pt; line-height: 4.2mm; font-weight: 700; }
+  .img { display: inline-block; width: 16mm; height: 10mm; border: 1px solid #aaa; background: linear-gradient(135deg, #cfe3f1 0 55%, #9cc79a 55%); vertical-align: middle; border-radius: 0.8mm; }
+  table.mini { border-collapse: collapse; font-size: 8.5pt; }
+  table.mini td, table.mini th { border: 1px solid #aaa; padding: 0.3mm 2mm; }
+  table.mini th { background: #e8eef4; }
+  .traps { margin-top: 2.5mm; background: #fff6e0; border: 1px solid #f0c36d; border-radius: 2mm; padding: 1.8mm 3mm; }
+  .traps h3 { margin: 0 0 1mm; font-size: 10.3pt; color: #8a5a00; }
+  .traps ul { margin: 0; padding-left: 4.5mm; columns: 2; column-gap: 6mm; }
+  .traps li { margin-bottom: 0.6mm; break-inside: avoid; }
+  footer { margin-top: 2mm; font-size: 8pt; color: #666; display: flex; justify-content: space-between; }
+
+  /* Rückseite */
+  .intro { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); gap: 4mm; margin-bottom: 3mm; }
+  .box { border: 1px solid #cfd8e3; border-radius: 2mm; padding: 2mm 3mm; }
+  .box h3 { margin: 0 0 1.2mm; font-size: 10.5pt; color: #0b6e99; }
+  .box p { margin: 0 0 1.2mm; }
+  .tgrid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 2.5mm; flex: 1; align-content: start; }
+  .tcard { border: 1px solid #cfd8e3; border-radius: 2mm; padding: 2mm 2.5mm; break-inside: avoid; }
+  .tcard h3 { margin: 0 0 0.6mm; font-size: 10.3pt; }
+  .tcard .fach { font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.5px; color: #0b6e99; font-weight: 700; }
+  .tcard p { margin: 0.8mm 0 1.2mm; font-size: 8.8pt; color: #333; }
+  .tcard pre { font-size: 7.9pt; }
+  .more { margin-top: 2.5mm; }
+  .more ul { margin: 0.5mm 0 0; padding-left: 4.5mm; columns: 2; column-gap: 6mm; font-size: 8.8pt; }
+  .links { margin-top: 2.5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .links .box code { font-size: 8.8pt; font-weight: 700; }
+  .save ol { margin: 0; padding-left: 4.5mm; }
+  .save li { margin-bottom: 0.5mm; }
+</style>
+</head>
+<body>
+
+<!-- ================= VORDERSEITE ================= -->
+<section class="page">
+  <header>
+    <h1>LiaScript – Spickzettel</h1>
+    <span class="sub">Interaktive Lernkurse aus einfachem Text</span>
+  </header>
+
+  <div class="head-row"><span></span><span>Das tippst du …</span><span>… das kommt raus</span></div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="num">1 <h3>Kopf des Kurses</h3></div>
+      <div><pre>&lt;!--
+author:   Eure Namen
+language: de
+narrator: Deutsch Female
+--&gt;</pre></div>
+      <div class="out">Steht <b>ganz oben</b> in der Datei. Legt fest, wer den Kurs geschrieben hat und mit welcher Stimme vorgelesen wird.</div>
+    </div>
+
+    <div class="card">
+      <div class="num">2 <h3>Neue Folie</h3></div>
+      <div><pre># Mein Kurs
+## Erste Folie
+## Zweite Folie</pre></div>
+      <div class="out"><span class="slide-h">Erste Folie</span><div class="hint">Jede Zeile mit <code>#</code> beginnt eine neue Folie. Mehr <code>#</code> = Unterkapitel.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="num">3 <h3>Text gestalten</h3></div>
+      <div><pre>**fett**   *kursiv*   ~~durch~~
+
+- Punkt eins
+- Punkt zwei</pre></div>
+      <div class="out"><b>fett</b> &nbsp; <i>kursiv</i> &nbsp; <s>durch</s><ul style="margin:0.8mm 0 0;padding-left:4mm"><li>Punkt eins</li><li>Punkt zwei</li></ul></div>
+    </div>
+
+    <div class="card">
+      <div class="num">4 <h3>Bild, Video, Link</h3></div>
+      <div><pre>![Beschreibung](https://…/bild.jpg)
+!?[Video](https://youtu.be/…)
+[Linktext](https://…)</pre></div>
+      <div class="out"><span class="img"></span> &nbsp;Bild · Video-Player · <u style="color:#0b6e99">Linktext</u><div class="hint"><code>!</code> = Bild, <code>!?</code> = Video. Die Beschreibung hilft blinden Menschen.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="num">5 <h3>Tabelle</h3></div>
+      <div><pre>| Jahr | Einwohner |
+|------|-----------|
+| 1990 | 50 000    |
+| 2020 | 41 000    |</pre></div>
+      <div class="out"><table class="mini"><tr><th>Jahr</th><th>Einwohner</th></tr><tr><td>1990</td><td>50 000</td></tr><tr><td>2020</td><td>41 000</td></tr></table><div class="hint">Bei Zahlen bietet LiaScript auch ein Diagramm an.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="num">6 <h3>Quiz: eine Antwort richtig</h3></div>
+      <div><pre>Wie heißt die Hauptstadt von Sachsen?
+
+- [( )] Leipzig
+- [(X)] Dresden
+- [( )] Chemnitz</pre></div>
+      <div class="out">Wie heißt die Hauptstadt von Sachsen?<div class="opt"><span class="radio"></span>Leipzig</div><div class="opt"><span class="radio on"></span>Dresden</div><div class="opt"><span class="radio"></span>Chemnitz</div><span class="btn">Prüfen</span></div>
+    </div>
+
+    <div class="card">
+      <div class="num">7 <h3>Quiz: mehrere Antworten richtig</h3></div>
+      <div><pre>Welche Zahlen sind gerade?
+
+- [[X]] 4
+- [[ ]] 7
+- [[X]] 10</pre></div>
+      <div class="out">Welche Zahlen sind gerade?<div class="opt"><span class="check on"></span>4</div><div class="opt"><span class="check"></span>7</div><div class="opt"><span class="check on"></span>10</div><span class="btn">Prüfen</span></div>
+    </div>
+
+    <div class="card">
+      <div class="num">8 <h3>Quiz: Antwort eintippen</h3></div>
+      <div><pre>Wie viel ist 7 · 8?
+
+[[56]]</pre></div>
+      <div class="out">Wie viel ist 7 · 8?<br><span class="gap"></span> <span class="btn">Prüfen</span><div class="hint">Die Antwort muss genau so eingegeben werden.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="num">9 <h3>Nacheinander einblenden</h3></div>
+      <div><pre>{{1}}
+Das erscheint beim 1. Klick.
+
+{{2}}
+Das erscheint beim 2. Klick.</pre></div>
+      <div class="out"><span class="badge">1</span> Das erscheint beim 1. Klick.<br><span class="badge">2</span> Das erscheint beim 2. Klick.<div class="hint">Im Präsentationsmodus mit dem Pfeil ▶ weiterklicken.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="num">10 <h3>Vorlesen lassen</h3></div>
+      <div><pre>--{{1}}--
+Dieser Text wird beim 1. Klick
+vorgelesen.</pre></div>
+      <div class="out">Hörbar, nicht sichtbar 🔊<div class="hint">Läuft im Präsentationsmodus automatisch. Lässt nichts erscheinen – dafür braucht es <code>{{1}}</code>.</div></div>
+    </div>
+  </div>
+
+  <div class="traps">
+    <h3>⚠ Typische Stolperfallen</h3>
+    <ul>
+      <li><b>Leerzeile</b> zwischen zwei Blöcken (Absatz, Liste, Quiz) nicht vergessen.</li>
+      <li>Die richtige Antwort braucht ein <b>großes X</b>: <code>[(X)]</code>, <code>[[X]]</code>.</li>
+      <li>Der Kopf <code>&lt;!-- … --&gt;</code> muss <b>ganz oben</b> stehen.</li>
+      <li><code>**fett**</code> darf nicht über einen Zeilenumbruch gehen.</li>
+      <li>Jedes <code>#</code> am Zeilenanfang macht eine <b>neue Folie</b>.</li>
+      <li>Klappt etwas nicht? Mit dem Spickzettel vergleichen – oft fehlt ein Leerzeichen.</li>
+    </ul>
+  </div>
+  <footer><span>Bausteine 1–10: Grundlagen</span><span>Rückseite: Templates & Speichern →</span></footer>
+</section>
+
+<!-- ================= RÜCKSEITE ================= -->
+<section class="page">
+  <header>
+    <h1>Templates – LiaScript erweitern</h1>
+    <span class="sub">Python, Musik, Chemie, Physik … mit einer Zeile</span>
+  </header>
+
+  <div class="intro">
+    <div class="box">
+      <h3>So bindest du ein Template ein</h3>
+      <p><b>Schritt 1:</b> Die <code>import:</code>-Zeile in den Kopf schreiben (Baustein 1):</p>
+<pre>&lt;!--
+author:   Eure Namen
+language: de
+import:   https://raw.githubusercontent.com/LiaTemplates/Pyodide/master/README.md
+--&gt;</pre>
+      <p style="margin-top:1.2mm"><b>Schritt 2:</b> Das Kommando mit <code>@</code> im Kurs benutzen (siehe Beispiele unten).</p>
+    </div>
+    <div class="box">
+      <h3>Gut zu wissen</h3>
+      <p>• Mehrere Templates? Einfach <b>mehrere <code>import:</code>-Zeilen</b> untereinander.</p>
+      <p>• Die Adresse muss <b>genau stimmen</b> – am besten kopieren statt abtippen.</p>
+      <p>• Templates laden aus dem Internet. Beim ersten Mal kann es ein paar Sekunden dauern.</p>
+      <p>• Alle Adressen zum Kopieren stehen auch im Workshop-Kurs.</p>
+    </div>
+  </div>
+
+  <div class="tgrid">
+    <div class="tcard">
+      <div class="fach">Informatik · Mathe</div>
+      <h3>Python ausführen</h3>
+      <p><code>import: …/LiaTemplates/Pyodide/master/README.md</code></p>
+<pre>```python
+for i in range(5):
+    print("Hallo", i)
+```
+@Pyodide.eval</pre>
+      <p>Der Code kann im Kurs geändert und mit ▶ gestartet werden.</p>
+    </div>
+
+    <div class="tcard">
+      <div class="fach">Alle Fächer</div>
+      <h3>Diagramme (Mermaid)</h3>
+      <p><code>import: …/LiaTemplates/mermaid_template/master/README.md</code></p>
+<pre>```mermaid @mermaid
+graph LR
+  Sonne --&gt; Pflanze
+  Pflanze --&gt; Hase
+  Hase --&gt; Fuchs
+```</pre>
+      <p>Aus Pfeilen wird ein gezeichnetes Diagramm, z.&nbsp;B. eine Nahrungskette.</p>
+    </div>
+
+    <div class="tcard">
+      <div class="fach">Musik</div>
+      <h3>Noten schreiben und abspielen</h3>
+      <p><code>import: …/LiaTemplates/ABCjs/main/README.md</code></p>
+<pre>```abc @ABCJS.render
+X: 1
+T: Alle meine Entchen
+M: 4/4
+L: 1/8
+K: C
+CDEF G2G2 | AAAA G4 |
+```</pre>
+    </div>
+
+    <div class="tcard">
+      <div class="fach">Chemie</div>
+      <h3>Periodensystem</h3>
+      <p><code>import: …/LiaTemplates/PeriodicTable/main/README.md</code></p>
+<pre>@PeriodicTable</pre>
+      <p>Ein interaktives Periodensystem auf der Folie – eine Zeile genügt.</p>
+      <div class="fach" style="margin-top:2.5mm">Chemie · Physik</div>
+      <h3>Labor &amp; Stromkreise</h3>
+      <p><b>Lia-ChemLab</b> (<code>@ChemLab.sim</code>) – Versuche im virtuellen Labor.<br>
+      <b>Lia-Circuits</b> (<code>@Circuits.sim</code>) – Schaltungen bauen und messen.<br>
+      Beispiele zum Kopieren im Workshop-Kurs.</p>
+    </div>
+  </div>
+
+  <div class="box more">
+    <h3>Noch mehr Templates – über 80 auf <code>github.com/LiaTemplates</code></h3>
+    <ul>
+      <li><b>tiny-turtle</b> – Turtle-Grafik programmieren</li>
+      <li><b>JSXGraph</b> – bewegliche Mathe-Grafiken</li>
+      <li><b>ScratchBlocks</b> – Scratch-Blöcke im Kurs</li>
+      <li><b>MicroBit-Simulator</b> – micro:bit im Browser</li>
+      <li><b>Wikimedia</b> – Bilder mit korrekter Lizenz</li>
+      <li><b>Chat-Simulation</b> – Gespräche als Chat darstellen</li>
+    </ul>
+  </div>
+
+  <div class="links">
+    <div class="box save">
+      <h3>💾 Kurs speichern &amp; teilen</h3>
+      <ol>
+        <li>Im LiveEditor den <b>Teilen-Link</b> erzeugen und an euch selbst schicken.</li>
+        <li>Zur Sicherheit die <b>.md-Datei herunterladen</b>.</li>
+        <li>Weiterarbeiten: Datei im LiveEditor wieder öffnen.</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h3>🔗 Wichtige Adressen</h3>
+      <p>Editor: <code>liascript.github.io/LiveEditor</code></p>
+      <p>Templates: <code>github.com/LiaTemplates</code></p>
+      <p>Anleitung: <code>liascript.github.io</code></p>
+    </div>
+  </div>
+  <footer><span>LiaScript-Workshop · Klasse 11</span><span>Stand Dezember 2026</span></footer>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Nur die Kursmaterialien sind öffentlich – alles andere bleibt lokal.
+/*
+!/.gitignore
+!/README.md
+!/01_LiveEditor.md
+!/02_Templates.md
+!/03_LiaAgent.md
+!/img/
+!/spickzettel.html
+!/spickzettel.pdf
+
+# Vom Agenten-Ordner nur der Starterkurs
+!/liaagent_demo/
+/liaagent_demo/*
+!/liaagent_demo/README.md
