@@ -41,7 +41,7 @@ Dieser Workshop ist mehr als eine Vorführung. Gemeinsam mit Herrn Lommatzsch
 untersuchen wir, wie gut sich LiaScript und die KI-Werkzeuge für die Schule
 eignen. Ihr seid dabei unsere Testerinnen und Tester.
 
-Dieser Workshop ist **keine klassisches Tutorial**, sondern ein Experiment.
+Dieser Workshop ist **kein klassisches Tutorial**, sondern ein Experiment.
 
 Gemeinsam mit **Herrn Lommatzsch** untersuchen wir:
 
@@ -101,7 +101,7 @@ Quizze und eine Animation.
 
 **Ihr schreibt euren ersten Kurs – zu zweit, mit dem Spickzettel.**
 
-- Den **LiveEditor** im Browser öffnen – keine Installation, kein Konto
+- Den **LiveEditor** mit [unserer Vorlage](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md) öffnen – keine Installation, kein Konto
 - **Aufgabe 1:** Folien, Text und ein Bild
 - **Aufgabe 2:** drei Arten von Quizzen
 - **Aufgabe 3:** Einblenden und Vorlesen

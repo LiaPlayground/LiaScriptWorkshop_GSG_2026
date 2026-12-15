@@ -47,9 +47,13 @@ müsst nichts installieren und braucht kein Konto.
 Zum Schreiben benutzen wir den **LiveEditor**. Er läuft im Browser – keine
 Installation, kein Konto.
 
-1. Öffnet im Browser: **[liascript.github.io/LiveEditor](https://liascript.github.io/LiveEditor/)**
-2. Klickt auf **„New Course“** und dann auf **„Blank document“** (leeres Dokument).
-3. Oben rechts bei **„EN“** könnt ihr die Sprache auf Deutsch umstellen.
+1. Öffnet **[unsere Vorlage im LiveEditor](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)** – den Link gibt es auch im Pad
+   und als QR-Code unten.
+2. **Sofort:** oben rechts im Menü **⋮** auf **„Kopie anlegen“** klicken
+   (englisch: „Make a copy“). Erst dann wird euer Kurs gespeichert!
+3. Oben rechts bei **„DE“ / „EN“** könnt ihr die Sprache umstellen.
+
+[qr-code](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/LiaPlayground/LiaScriptWorkshop_GSG_2026/main/vorlage.md)
 
 > ⚠️ **Wichtig:** Euer Kurs wird **nur in diesem Browser** gespeichert.
 > Wenn der Schulrechner aufgeräumt wird, ist er weg. Ladet ihn deshalb am Ende
@@ -79,27 +83,8 @@ Nach jeder Aufgabe wechselt ihr.
 - 📄 die andere **liest auf dem Spickzettel nach**.
 - 🔄 Nach jeder Aufgabe **wechselt ihr**.
 
-Ihr könnt mit diesem Grundgerüst starten – einfach in den Editor kopieren:
-
-````markdown
-<!--
-author:   Eure Namen
-language: de
-narrator: Deutsch Female
--->
-
-# Weihnachten – wissenschaftlich betrachtet
-
-Unser Thema: ...
-
-## Was steckt dahinter?
-
-...
-
-## Wusstet ihr schon?
-
-...
-````
+Eure Vorlage enthält schon den **Kopf**, einen **Titel** und **zwei Folien**.
+Tragt als Erstes oben bei `author:` eure Namen ein.
 
 ## Aufgabe 1: Eure ersten Folien
 
