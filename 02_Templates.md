@@ -285,6 +285,18 @@ Es gibt über 80 Templates unter
 
 Auf jeder Seite steht oben, wie man das Template einbindet und benutzt.
 
+**Speziell für die Schule:** Auf **[SchulLia → Tutorials & Demos](https://schullia.github.io/templates/)**
+gibt es Templates von MINT-the-GAP mit Beispielen und CheatSheet-Karten, zum
+Beispiel:
+
+| Template                                                           | Was es kann                                   |
+| ------------------------------------------------------------------ | --------------------------------------------- |
+| [lia-electro](https://github.com/MINT-the-GAP/lia-electro)         | Schaltpläne zeichnen, ergänzen und prüfen     |
+| [lia-kachel](https://github.com/MINT-the-GAP/lia-kachel)           | Zuordnen und Ordnen mit Kacheln               |
+| [lia-coordinate](https://github.com/MINT-the-GAP/lia-coordinate)   | Koordinatensysteme und Geometrieaufgaben      |
+| [lia-orthography](https://github.com/MINT-the-GAP/lia-orthography) | Rechtschreibung, Textkorrektur und Diktat     |
+| [lia-llm](https://github.com/MINT-the-GAP/lia-llm)                 | KI-Rückmeldung auf freie Antworten            |
+
 ## Aufgabe 4: Ein Template einbauen
 
 --{{0}}--
@@ -315,3 +327,4 @@ Unterricht helfen?
 
 - Hat das **Einbauen** geklappt – oder wo hakte es?
 - In welchem **Fach** würde euch ein Template wirklich helfen – und welches?
+- Findet ihr auf **SchulLia** schnell das passende Template?

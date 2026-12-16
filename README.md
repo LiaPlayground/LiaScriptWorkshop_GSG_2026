@@ -115,6 +115,41 @@ LiaScript macht aus **einfachem Text** einen **interaktiven Kurs**:
 - **Drei Ansichten:** als Lehrbuch zum Lesen, als Folien oder als Präsentation
   mit Vorlesestimme. Probiert es oben rechts beim Buch-Symbol 📖 aus!
 
+## SchulLia: LiaScript für die Schule
+
+--{{0}}--
+Herr Lommatzsch und MINT-the-GAP sammeln auf SchulLia alles, was Lehrkräfte
+für LiaScript in der Schule brauchen: fertige Kurse, eine Aufgabensammlung,
+Templates für den Unterricht und ein CheatSheet. Daran messen wir heute auch
+unsere Untersuchung.
+
+**SchulLia** sammelt LiaScript speziell für den Unterricht – von Herrn
+Lommatzsch und MINT-the-GAP:
+
+<section style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center;">
+<div style="flex: 1 1 22rem;">
+
+| Was?                    | Wo?                                                              |
+| ----------------------- | ---------------------------------------------------------------- |
+| Startseite              | [schullia.github.io](https://schullia.github.io/)                                       |
+| Fertige Kurse           | [SchulLia → Kurse](https://schullia.github.io/kurse/)                                   |
+| Aufgabensammlung        | [MINT-the-GAP Aufgabensammlung](https://mint-the-gap.github.io/Aufgabensammlung/)                            |
+| Templates für die Schule | [SchulLia → Tutorials & Demos](https://schullia.github.io/templates/)                  |
+| CheatSheet zum Drucken  | [CheatSheet (PDF)](https://raw.githubusercontent.com/MLomma/Fortbildung26/main/cheatsheet.pdf)                                         |
+| Bedienung kennenlernen  | [Erkundungskurs](https://liascript.github.io/course/?https://raw.githubusercontent.com/MLomma/Fortbildung26/refs/heads/main/Erkunden.md)                                           |
+
+</div>
+<div style="flex: 0 0 auto;">
+
+[qr-code](https://schullia.github.io/)
+
+</div>
+</section>
+
+{{1}}
+> 🔬 **Unsere Leitfrage für heute:** Was müsste SchulLia bieten, damit Lehrkräfte
+> und Schüler wirklich damit arbeiten? Achtet in allen drei Teilen darauf.
+
 # Teil 1: Schreiben im LiveEditor
 
 --{{0}}--
@@ -226,11 +261,26 @@ Eure Rückmeldung fließt direkt in unsere **Untersuchung mit Herrn Lommatzsch**
 - Welches der drei Werkzeuge – LiveEditor, Templates, LiaAgent – passt am
   besten in die Schule?
 
+**Und SchulLia?** ([schullia.github.io](https://schullia.github.io/))
+
+- Was sollte **SchulLia** zusätzlich anbieten – Kurse, Aufgaben, Templates,
+  CheatSheets, KI-Unterstützung?
+- Was würde eure **Lehrkräfte** überzeugen, damit anzufangen?
+
 ## Links zum Weitermachen
 
 - **LiveEditor:** [liascript.github.io/LiveEditor](https://liascript.github.io/LiveEditor/)
 - **Templates:** [github.com/LiaTemplates](https://github.com/LiaTemplates)
 - **Anleitung zu LiaScript:** [liascript.github.io](https://liascript.github.io)
 - **Spickzettel zum Ausdrucken:** [spickzettel.pdf](spickzettel.pdf)
+
+**SchulLia – LiaScript für die Schule:**
+
+- **Startseite:** [schullia.github.io](https://schullia.github.io/)
+- **Fertige Kurse:** [schullia.github.io/kurse](https://schullia.github.io/kurse/)
+- **Aufgabensammlung:** [mint-the-gap.github.io/Aufgabensammlung](https://mint-the-gap.github.io/Aufgabensammlung/)
+- **Tutorials & Demos** (Templates und CheatSheet-Karten): [schullia.github.io/templates](https://schullia.github.io/templates/)
+- **CheatSheet (PDF):** [cheatsheet.pdf](https://raw.githubusercontent.com/MLomma/Fortbildung26/main/cheatsheet.pdf)
+- **Erkundungskurs:** [Bedienung von LiaScript kennenlernen](https://liascript.github.io/course/?https://raw.githubusercontent.com/MLomma/Fortbildung26/refs/heads/main/Erkunden.md)
 
 **Danke fürs Mitmachen!** 🎉

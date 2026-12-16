@@ -206,4 +206,5 @@ Kurze Runde, bevor es weitergeht: Wie seid ihr mit dem LiveEditor zurechtgekomme
 
 - Wie seid ihr mit dem **LiveEditor** zurechtgekommen?
 - Was war **leichter** als gedacht – und wo seid ihr **hängen geblieben**?
-- Hat der **Spickzettel** gereicht?
+- Hat der **Spickzettel** gereicht? Mehr Bausteine stehen im
+  [SchulLia-CheatSheet](https://raw.githubusercontent.com/MLomma/Fortbildung26/main/cheatsheet.pdf) und auf [SchulLia → Tutorials & Demos](https://schullia.github.io/templates/).
