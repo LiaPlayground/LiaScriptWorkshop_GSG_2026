@@ -14,3 +14,11 @@
 !/liaagent_demo/
 /liaagent_demo/*
 !/liaagent_demo/README.md
+
+# LiaLMS: nur Anleitung und Kurse öffentlich – Daten der Klasse nie
+!/lms/
+/lms/*
+!/lms/README.md
+!/lms/courses/
+/lms/class/
+/lms/courses/*/journal.md
