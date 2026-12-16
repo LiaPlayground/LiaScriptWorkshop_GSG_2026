@@ -1,6 +1,6 @@
 <!--
 author:   Sebastian Zug
-version:  1.0.0
+version:  1.2.0
 language: de
 narrator: Deutsch Female
 

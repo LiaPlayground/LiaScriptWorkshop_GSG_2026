@@ -1,6 +1,6 @@
 <!--
 author:   Sebastian Zug (TU Bergakademie Freiberg), Martin Lommatzsch (Geschwister-Scholl-Gymnasium Freiberg)
-version:  1.1.0
+version:  1.2.0
 language: de
 narrator: Deutsch Female
 
